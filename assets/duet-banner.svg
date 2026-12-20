@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="216" viewBox="0 0 960 216" role="img" aria-labelledby="title desc">
+<title id="title">Duet — Two platforms. One inbox.</title><desc id="desc">A calm lavender Duet product banner showing two message streams merging into a single inbox.</desc>
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#F7F5FC"/><stop offset="1" stop-color="#E7E9F7"/></linearGradient>
+<linearGradient id="card" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#FFFFFF"/><stop offset="1" stop-color="#F6F5FC"/></linearGradient>
+</defs>
+<rect x="1" y="1" width="958" height="214" rx="24" fill="url(#bg)" stroke="#D9DBE9"/>
+<circle cx="886" cy="42" r="76" fill="#FFFFFF" opacity=".31"/>
+<circle cx="752" cy="232" r="109" fill="#E3DEF6" opacity=".55"/>
+<g transform="translate(46 53)" fill="none" stroke="#27283D" stroke-width="3"><circle cx="14" cy="16" r="13"/><circle cx="25" cy="16" r="13"/></g>
+<text x="96" y="87" fill="#242536" font-size="49" font-family="Arial,Inter,sans-serif" font-weight="700" letter-spacing="-1.4">Duet</text>
+<text x="48" y="133" fill="#35374C" font-size="21" font-family="Arial,Inter,sans-serif" font-weight="600">Two platforms. One inbox.</text>
+<text x="48" y="164" fill="#676B82" font-size="13" font-family="Arial,Inter,sans-serif" letter-spacing="0.6">UNIFIED SOCIAL MESSAGING WORKSPACE</text>
+<g transform="translate(558 37)">
+<rect x="0" y="0" width="126" height="55" rx="13" fill="#F2F5FA" stroke="#D7DDEA"/>
+<circle cx="23" cy="20" r="9" fill="#7188A9"/><rect x="42" y="16" width="67" height="7" rx="3.5" fill="#8193AF" opacity=".8"/><rect x="16" y="35" width="79" height="5" rx="2.5" fill="#C7D1E0"/>
+<rect x="0" y="88" width="126" height="55" rx="13" fill="#FFF0F2" stroke="#EDD3D9"/>
+<circle cx="23" cy="108" r="9" fill="#CF8195"/><rect x="42" y="104" width="67" height="7" rx="3.5" fill="#CF8195" opacity=".8"/><rect x="16" y="123" width="79" height="5" rx="2.5" fill="#E7BEC8"/>
+<path d="M132 27 C171 27 152 64 192 64 M132 116 C171 116 152 79 192 79" stroke="#9C91C8" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+<rect x="194" y="13" width="166" height="116" rx="15" fill="url(#card)" stroke="#CACBDD"/>
+<path d="M214 44h126" stroke="#E5E5EF" stroke-width="1.5"/>
+<circle cx="218" cy="29" r="3" fill="#726AC2"/><rect x="227" y="26" width="63" height="6" rx="3" fill="#55566F" opacity=".76"/>
+<circle cx="218" cy="63" r="6.5" fill="#8C9DBA"/><rect x="230" y="60" width="96" height="6" rx="3" fill="#DBDDEA"/><circle cx="337" cy="63" r="4" fill="#7369C5"/>
+<circle cx="218" cy="83" r="6.5" fill="#D39BAB"/><rect x="230" y="80" width="81" height="6" rx="3" fill="#DBDDEA"/>
+<circle cx="218" cy="103" r="6.5" fill="#8C9DBA"/><rect x="230" y="100" width="100" height="6" rx="3" fill="#DBDDEA"/>
+</g></svg>
