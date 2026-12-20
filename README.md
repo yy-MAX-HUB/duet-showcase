@@ -1,74 +1,125 @@
-<div align="center">
+<p align="center">
+  <a href="https://mrjuhe.cn"><img src="assets/duet-banner.svg" width="960" alt="Duet — Two platforms. One inbox."></a>
+</p>
 
-# Duet
+<h1 align="center">抖音小红书私信聚合</h1>
 
-**抖音、小红书的私信，一个收件箱。**
+<p align="center"><strong>回私信，不用来回切。</strong><br>
+一个工作台，查看、筛选和处理抖音与小红书的私信会话。</p>
 
-不再来回切换两个平台，在同一个工作台处理客户咨询。
+<p align="center">
+  <a href="https://mrjuhe.cn"><img alt="Web - 立即体验" src="https://img.shields.io/badge/Web-%E7%AB%8B%E5%8D%B3%E4%BD%93%E9%AA%8C-5B50C8?style=for-the-badge"></a>
+  <a href="https://mrjuhe.cn"><img alt="Free - 现阶段免费" src="https://img.shields.io/badge/Free-%E7%8E%B0%E9%98%B6%E6%AE%B5%E5%85%8D%E8%B4%B9-168577?style=for-the-badge"></a>
+  <a href="https://github.com/yy-MAX-HUB/duet-showcase/issues"><img alt="Feedback - 功能反馈" src="https://img.shields.io/badge/Feedback-%E5%8A%9F%E8%83%BD%E5%8F%8D%E9%A6%88-536782?style=for-the-badge"></a>
+</p>
 
-[**立即免费体验 Duet →**](https://mrjuhe.cn) · [提交反馈 / 功能建议](https://github.com/yy-MAX-HUB/duet-showcase/issues/new)
+<p align="center"><a href="https://mrjuhe.cn">官网</a> · <a href="#核心能力">核心能力</a> · <a href="#产品截图">产品截图</a> · <a href="#开始使用">开始使用</a> · <a href="#问题与建议">问题与建议</a></p>
 
-</div>
+<p align="center">
+  <a href="https://mrjuhe.cn"><img src="assets/inbox-douyin.png" width="100%" alt="Duet 抖音与小红书私信聚合工作台：账号、会话、消息及回复身份"></a>
+</p>
 
-[![Duet 双平台私信工作台演示](assets/inbox-douyin.png)](https://mrjuhe.cn)
+> 线上版本的真实界面渲染，采用虚构账号和消息展示，非真实客户数据。
 
-> 产品界面截图，使用虚构演示账号和消息，不含真实客户资料。
+## 为什么需要 Duet？
 
-## 为什么做 Duet？
+如果你每天同时运营抖音和小红书，就会知道在不同平台、不同账号之间切换的麻烦：抖音进了新咨询，小红书的消息还没回，同名客户又可能来自两个不同的账号。
 
-如果你同时运营抖音和小红书，可能每天都在重复这件事：看看抖音的新咨询，再切到小红书回复消息，多个账号之间还要反复确认当前回复的身份。
+Duet 将两边的私信集中到一个界面，把时间留给真正需要你处理的事情。
 
-Duet 把这两边的私信放在同一个工作台，让运营人员少切一个工具，多专注于客户本身。
+| 过去的工作方式 | 使用 Duet |
+| --- | --- |
+| 在两个平台间反复切换 | 同一个工作台查看两边会话 |
+| 一个个账号检查新消息 | 按平台、账号及未读筛选 |
+| 看到客户昵称还要确认来源 | 平台与回复账号清晰标记 |
+| 在不同界面查看聊天历史 | 统一的会话记录和操作方式 |
 
-## 你能用它做什么？
+## 核心能力
 
 <table>
-<tr><td><strong>一个统一收件箱</strong><br>查看抖音和小红书的会话，集中处理日常咨询。</td><td><strong>清楚的来源标记</strong><br>识别每条会话的平台与账号，减少回复身份混淆。</td></tr>
-<tr><td><strong>账号筛选与未读管理</strong><br>按平台、账号或未读状态筛选，快速找到需要关注的会话。</td><td><strong>私信会话视图</strong><br>浏览聊天记录，在确认来源账号后处理回复。</td></tr>
+<tr>
+<td width="50%"><b>① 双平台聚合</b><br>在一个收件箱查看抖音、小红书会话，不必按平台分别打开页面。</td>
+<td width="50%"><b>② 多账号管理</b><br>按平台和具体账号筛选，切换当前工作范围，查看对应会话。</td>
+</tr>
+<tr>
+<td><b>③ 消息与未读</b><br>支持会话预览、搜索及未读筛选，方便快速找到需要关注的咨询。</td>
+<td><b>④ 回复身份可见</b><br>在聊天区确认消息来源、当前回复账号，并在确认后处理私信。</td>
+</tr>
 </table>
 
-### 两个平台，同一个工作界面
+## 产品截图
 
-![Duet 小红书会话演示](assets/inbox-xiaohongshu.png)
+### 一套界面，两种平台
 
-同样的工作流程、不同的平台标记。截图为演示数据，具体可绑定的账号类型和消息能力以产品内为准。
+<table>
+<tr>
+<td width="50%" align="center"><b>抖音会话</b><br><img src="assets/inbox-douyin.png" width="100%" alt="抖音会话工作台"></td>
+<td width="50%" align="center"><b>小红书会话</b><br><img src="assets/inbox-xiaohongshu.png" width="100%" alt="小红书会话工作台"></td>
+</tr>
+</table>
+
+两个平台使用一致的操作方式，平台标记和回复账号仍然独立。点击图片可查看原图。
+
+### 登录与注册
+
+<p align="center"><img src="assets/login.png" width="88%" alt="Duet 产品登录页面"></p>
 
 ## 开始使用
 
-1. 打开 [mrjuhe.cn](https://mrjuhe.cn)，注册 Duet 账号。
-2. 在账号管理中按页面指引添加你拥有或获授权的抖音及小红书账号。
-3. 进入私信工作台，使用平台、账号及未读筛选处理会话。
+| 步骤 | 你的操作 |
+| --- | --- |
+| 01 · 注册 | 打开 [**mrjuhe.cn**](https://mrjuhe.cn)，创建 Duet 账号 |
+| 02 · 添加账号 | 按账号管理页指引添加你本人拥有或已获授权的抖音、小红书账号 |
+| 03 · 体验 | 进入私信工作台，选择账号，看会话、找未读、确认回复身份 |
 
-**当前所有用户均可免费使用。** Duet 处于早期阶段，我们正在根据实际运营需求持续打磨体验。
+**现阶段所有用户免费使用。** 不需要购买会员才能开始体验。具体可连接的账号类型和各类消息能力以产品内实际支持为准。
+
+## 适用人群
+
+- 同时管理抖音与小红书私信的个人运营者
+- 工作室、同城服务商家和内容电商团队
+- 负责多个社交账号、需要集中处理咨询的人
+
+## 常见问题
 
 <details>
-<summary>查看登录界面</summary>
+<summary><b>Duet 需要下载安装吗？</b></summary>
 
-![Duet 登录界面](assets/login.png)
+Duet 提供网页工作台，直接在浏览器打开官网即可体验。
+
+</details>
+<details>
+<summary><b>现在收费吗？</b></summary>
+
+当前是免费体验阶段，先积累实际使用反馈、持续改进产品。不承诺未来永久免费的商业政策。
+
+</details>
+<details>
+<summary><b>账号绑定有什么要求？</b></summary>
+
+仅使用本人拥有或者获得授权的账号，按产品内指引操作；具体账号兼容范围与消息能力以实际支持为准。请勿通过公开 Issue 或他人私信分享密码、验证码及客户真实聊天。
+
+</details>
+<details>
+<summary><b>这是开源项目吗？</b></summary>
+
+本仓库是 Duet 的公开产品展示与反馈入口，不包含业务源码，也不代表抖音或小红书官方授权。
 
 </details>
 
-## 适合谁？
+## 问题与建议
 
-- 同时运营抖音与小红书的个人运营者；
-- 内容电商、工作室和需要集中接待咨询的小团队；
-- 希望减少多平台切换、让每次回复的来源身份更清楚的运营人员。
+Duet 仍在早期迭代，我们需要真实使用者的反馈：
 
-如果你正在用两个平台处理私信，欢迎体验后告诉我们哪些地方真正省了时间，哪些还不够好。
+- 实际体验遇到问题：[提交 Bug](https://github.com/yy-MAX-HUB/duet-showcase/issues/new)
+- 缺一个关键功能：[提交功能建议](https://github.com/yy-MAX-HUB/duet-showcase/issues/new)
+- 关注后续更新：欢迎 Star 本仓库
 
-## 一起把 Duet 做得更好
-
-- [反馈 Bug / 提交功能建议](https://github.com/yy-MAX-HUB/duet-showcase/issues/new)
-- [访问产品](https://mrjuhe.cn)
-
-欢迎 Star 关注迭代，也欢迎直接给我们真实体验反馈。为保护业务与用户隐私，请勿在公开 Issue 中上传真实客户聊天、账号凭据或其他敏感信息。
-
-本仓库用于产品展示与公开反馈，不包含 Duet 的业务源码，不代表开源或平台官方授权。
+反馈时可以说明你的平台、操作步骤和预期效果。请只附脱敏截图，不公开客户私信或凭据。
 
 ---
 
-<div align="center">
-
-**[免费体验 Duet](https://mrjuhe.cn)**
-
-</div>
+<p align="center">
+  <strong>两个平台，一份工作台。</strong><br><br>
+  <a href="https://mrjuhe.cn"><b>立即免费体验 Duet →</b></a>
+</p>
